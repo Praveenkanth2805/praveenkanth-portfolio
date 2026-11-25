@@ -29,6 +29,36 @@ export const projects: Project[] = [
     ],
   },
 
+  // --- PRODUCTS (Self-Built) ---
+{
+  id: "prykrypt",
+  title: "PryKrypt - Image Steganography Tool",
+  description:
+    "A privacy-first image steganography web app that hides text or files inside PNG pixels. Uses LSB embedding across the RGB channels with optional AES-256-GCM encryption and PBKDF2-SHA256 key derivation. A strict zero-upload, client-side architecture — every byte of image processing, encryption and decryption runs entirely in the user's browser.",
+  technologies: [
+    "Next.js", "TypeScript", "Tailwind CSS", 
+    "Web Crypto API", "Canvas API", "Web Share API", "Lucide React"
+  ],
+  categories: ["Privacy Tool", "Cybersecurity", "Web App", "UI/UX"],
+  projectType: "product",
+  featured: true,
+  liveDemo: "https://prykrypt.vercel.app/",
+  github: "https://github.com/Praveenkanth2805/prykrypt",
+  imageType: "illustration",
+  // image: "/projects/prykrypt.png", // Add image path here
+  // imageType: "screenshot",          // Change to "screenshot" if you add a real image
+  features: [
+    "LSB Steganography: Hides payloads in the least-significant bits of the R, G and B channels — invisible to the eye and lossless in PNG.",
+    "AES-256-GCM Encryption: Optional password protection via the Web Crypto API with PBKDF2-SHA256 (210 000 iterations) and a fresh salt + IV per image.",
+    "Zero Uploads: Image decoding, encoding, encryption and decryption all run in the browser via Canvas and Web Crypto — no server, no database, no analytics.",
+    "Self-Verifying Output: Every generated PNG is decoded again in memory to confirm the payload survives the round trip before download.",
+    "Custom Container Format: A 14-byte self-describing header (magic 'PRYKRYPT', version, flags, 32-bit body length) enables reliable extraction across versions.",
+    "Web Share API: Sends the stego-PNG through the native share sheet as a document (not a photo) so WhatsApp, Telegram and iMessage do not recompress it.",
+    "Capacity Validation: Computes (W × H × 3) / 8 bytes per image and blocks payloads that do not fit — plus a 20 MP cap to protect browser memory.",
+    "Transparency-Safe Decoding: Semi-transparent pixels are composited onto black on load so the encoded RGBA data round-trips byte-for-byte."
+  ],
+},
+
   // --- PROFESSIONAL WORK (CONFIDENTIAL) ---
   {
     id: "whatsapp-data-analyzer",
