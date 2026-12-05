@@ -11,5 +11,6 @@ export type Project = {
   liveDemo?: string;
   featured?: boolean;
   features?: string[];
+  downloadUrl?: string;
   isConfidential?: boolean;
 };

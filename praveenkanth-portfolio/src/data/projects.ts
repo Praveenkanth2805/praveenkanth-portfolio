@@ -16,9 +16,9 @@ export const projects: Project[] = [
     featured: true,
     liveDemo: "https://pibblora-extension.vercel.app/",
     github: "https://github.com/Praveenkanth2805/pibblora-extension",
-    imageType: "illustration",
-    // image: "/projects/pibblora.png", // Add image path here
-    // imageType: "screenshot",         // Change to "screenshot" if you add a real image
+    // imageType: "illustration",
+    image: "/projects/pibblora.png", // Add image path here
+    imageType: "screenshot",         // Change to "screenshot" if you add a real image
     features: [
       "Browser Buddy: Animated pets (Cat, Pikachu, Spider-Man) that roam the screen.",
       "Interactive Spider Web: Dynamic SVG path animations for the spider pet.",
@@ -30,34 +30,73 @@ export const projects: Project[] = [
   },
 
   // --- PRODUCTS (Self-Built) ---
-{
-  id: "prykrypt",
-  title: "PryKrypt - Image Steganography Tool",
-  description:
-    "A privacy-first image steganography web app that hides text or files inside PNG pixels. Uses LSB embedding across the RGB channels with optional AES-256-GCM encryption and PBKDF2-SHA256 key derivation. A strict zero-upload, client-side architecture — every byte of image processing, encryption and decryption runs entirely in the user's browser.",
-  technologies: [
-    "Next.js", "TypeScript", "Tailwind CSS", 
-    "Web Crypto API", "Canvas API", "Web Share API", "Lucide React"
-  ],
-  categories: ["Privacy Tool", "Cybersecurity", "Web App", "UI/UX"],
-  projectType: "product",
-  featured: true,
-  liveDemo: "https://prykrypt.vercel.app/",
-  github: "https://github.com/Praveenkanth2805/prykrypt",
-  imageType: "illustration",
-  // image: "/projects/prykrypt.png", // Add image path here
-  // imageType: "screenshot",          // Change to "screenshot" if you add a real image
-  features: [
-    "LSB Steganography: Hides payloads in the least-significant bits of the R, G and B channels — invisible to the eye and lossless in PNG.",
-    "AES-256-GCM Encryption: Optional password protection via the Web Crypto API with PBKDF2-SHA256 (210 000 iterations) and a fresh salt + IV per image.",
-    "Zero Uploads: Image decoding, encoding, encryption and decryption all run in the browser via Canvas and Web Crypto — no server, no database, no analytics.",
-    "Self-Verifying Output: Every generated PNG is decoded again in memory to confirm the payload survives the round trip before download.",
-    "Custom Container Format: A 14-byte self-describing header (magic 'PRYKRYPT', version, flags, 32-bit body length) enables reliable extraction across versions.",
-    "Web Share API: Sends the stego-PNG through the native share sheet as a document (not a photo) so WhatsApp, Telegram and iMessage do not recompress it.",
-    "Capacity Validation: Computes (W × H × 3) / 8 bytes per image and blocks payloads that do not fit — plus a 20 MP cap to protect browser memory.",
-    "Transparency-Safe Decoding: Semi-transparent pixels are composited onto black on load so the encoded RGBA data round-trips byte-for-byte."
-  ],
-},
+  {
+    id: "prykrypt",
+    title: "PryKrypt – Image Steganography",
+    description:
+      "A privacy-focused image steganography web app that lets users hide secret text inside PNG and JPEG images, with optional password-based encryption. All processing happens locally in the browser.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Web Crypto API",
+    ],
+    categories: [
+      "Web Development",
+      "Cybersecurity",
+      "Privacy",
+    ],
+    projectType: "product",
+    featured: true,
+    liveDemo: "https://prykrypt.vercel.app/",
+    github: "https://github.com/Praveenkanth2805/prykrypt",
+    image: "/projects/prykrypt.png", // Add image path here
+    imageType: "screenshot",
+    features: [
+      "Hide secret text inside PNG and JPEG images",
+      "Extract hidden messages from PryKrypt images",
+      "Optional password-based AES-256-GCM encryption",
+      "Browser-based local processing with no server-side content handling",
+      "Privacy-focused design with no telemetry",
+    ],
+  },
+
+  {
+    id: "paisakeeper",
+    title: "PaisaKeeper – Personal Finance Manager",
+    description:
+      "An offline-first personal finance management app designed to help users track income, expenses, account transfers, budgets, savings goals, and financial activity through a simple and intuitive mobile experience.",
+    technologies: [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Expo Router",
+      "Expo SQLite",
+      "Zustand",
+    ],
+    categories: [
+      "Mobile Development",
+      "Personal Finance",
+      "Productivity",
+    ],
+    projectType: "product",
+    featured: true,
+    github: "https://github.com/Praveenkanth2805/PaisaKeeper",
+    downloadUrl: "https://github.com/Praveenkanth2805/PaisaKeeper/releases",
+    imageType: "illustration",
+    features: [
+      "Track income, expenses, and account transfers",
+      "Manage multiple financial accounts",
+      "Create budgets and monitor spending",
+      "Set savings goals and track progress",
+      "View financial reports and spending insights",
+      "Manage bill reminders and local notifications",
+      "Offline-first data storage using SQLite",
+      "Light, dark, and system theme support",
+      "Google Drive backup and restore",
+    ],
+  },
 
   // --- PROFESSIONAL WORK (CONFIDENTIAL) ---
   {

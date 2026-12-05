@@ -1,7 +1,14 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { X, Github, ExternalLink, FolderGit2, Lock } from "lucide-react";
+import {
+  X,
+  Github,
+  ExternalLink,
+  FolderGit2,
+  Lock,
+  Download,
+} from "lucide-react";
 import { Project } from "@/types/project";
 import { useTheme } from "@/hooks/useTheme";
 import { useLockBodyScroll } from "@/hooks/useLockBodyScroll";
@@ -101,7 +108,10 @@ export function ProjectModal({
                   priority
                 />
               ) : (
-                <FolderGit2 className={cn("h-16 w-16 opacity-60", c.accent)} aria-hidden />
+                <FolderGit2
+                  className={cn("h-16 w-16 opacity-60", c.accent)}
+                  aria-hidden
+                />
               )}
             </div>
 
@@ -115,7 +125,12 @@ export function ProjectModal({
                   {project.title}
                 </h3>
                 {project.isConfidential && (
-                  <span className={cn("flex items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider", c.chip)}>
+                  <span
+                    className={cn(
+                      "flex items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider",
+                      c.chip,
+                    )}
+                  >
                     <Lock className="h-3 w-3" /> Confidential
                   </span>
                 )}
@@ -201,8 +216,29 @@ export function ProjectModal({
                     <ExternalLink className="h-4 w-4" /> Live Demo
                   </a>
                 )}
+                {project.downloadUrl && (
+                  <a
+                    href={project.downloadUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={cn(
+                      "inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium",
+                      c.accentBg,
+                      c.ring,
+                    )}
+                  >
+                    <Download className="h-4 w-4" /> Download APK
+                  </a>
+                )}
                 {project.isConfidential && (
-                  <div className={cn("inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium opacity-70", c.surface, c.divider, "border")}>
+                  <div
+                    className={cn(
+                      "inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium opacity-70",
+                      c.surface,
+                      c.divider,
+                      "border",
+                    )}
+                  >
                     <Lock className="h-4 w-4" /> Source code is private
                   </div>
                 )}
