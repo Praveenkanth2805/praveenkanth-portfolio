@@ -62,113 +62,118 @@ export const projects: Project[] = [
     ],
   },
 
-  {
-    id: "paisakeeper",
-    title: "PaisaKeeper – Personal Finance Manager",
-    description:
-      "An offline-first personal finance management app designed to help users track income, expenses, account transfers, budgets, savings goals, and financial activity through a simple and intuitive mobile experience.",
-    technologies: [
-      "React Native",
-      "Expo",
-      "TypeScript",
-      "Expo Router",
-      "Expo SQLite",
-      "Zustand",
-    ],
-    categories: [
-      "Mobile Development",
-      "Personal Finance",
-      "Productivity",
-    ],
-    projectType: "product",
-    featured: true,
-    github: "https://github.com/Praveenkanth2805/PaisaKeeper",
-    downloadUrl: "https://github.com/Praveenkanth2805/PaisaKeeper/releases",
-    imageType: "illustration",
-    features: [
-      "Track income, expenses, and account transfers",
-      "Manage multiple financial accounts",
-      "Create budgets and monitor spending",
-      "Set savings goals and track progress",
-      "View financial reports and spending insights",
-      "Manage bill reminders and local notifications",
-      "Offline-first data storage using SQLite",
-      "Light, dark, and system theme support",
-      "Google Drive backup and restore",
-    ],
-  },
+  
+{
+  id: "paisakeeper",
+  title: "PaisaKeeper – Personal Finance Manager",
+  description:
+    "An offline-first personal finance management app that helps users manage their income, expenses, accounts, budgets, savings goals, and recurring bills. Designed with a privacy-focused approach, offering secure local data storage and encrypted backup options.",
+  technologies: [
+    "React Native",
+    "Expo",
+    "TypeScript",
+    "Expo Router",
+    "Expo SQLite",
+    "Zustand",
+  ],
+  categories: [
+    "Mobile Development",
+    "Personal Finance",
+    "Productivity",
+  ],
+  projectType: "product",
+  featured: true,
+  liveDemo: "https://paisakeeper.vercel.app/",
+  github: "https://github.com/Praveenkanth2805/PaisaKeeper",
+  downloadUrl:
+    "https://github.com/Praveenkanth2805/PaisaKeeper/releases",
+  image: "/projects/paisakeeper.png",
+  imageType: "screenshot",
+  features: [
+    "Track income, expenses, and account transfers",
+    "Manage multiple financial accounts",
+    "Create budgets and monitor spending",
+    "Set savings goals and track progress",
+    "View financial reports and spending insights",
+    "Manage bill reminders and local notifications",
+    "Offline-first data storage using SQLite",
+    "Light, dark, and system theme support",
+    "Encrypted backup and restore using Google Drive",
+  ],
+},
+
 
   // --- PROFESSIONAL WORK (CONFIDENTIAL) ---
-  {
-    id: "whatsapp-data-analyzer",
-    title: "WhatsApp Data Analyzer",
-    description:
-      "Engineered authentication and modernized the UI for an existing data analyzer. Refactored core logic to improve the accuracy of IN/OUT times and penalty calculations from exported chat data.",
-    technologies: ["React", "API Integration", "Auth", "UI/UX"],
-    categories: ["Professional Work", "Data Analysis"],
-    projectType: "professional",
-    featured: false,
-    isConfidential: true,
-    imageType: "illustration",
-    // image: "/projects/whatsapp-analyzer.png",
-    features: [
-      "Built secure authentication flow for data access.",
-      "Refactored IN/OUT time and penalty calculation logic.",
-      "Modernized the UI for better user experience.",
-      "Utilized AI tools for debugging and testing.",
-    ],
-  },
-  {
-    id: "employee-management-system",
-    title: "Employee Management System",
-    description:
-      "Integrated the WhatsApp Analyzer API into the existing Employee Management platform to fetch and display real-time IN/OUT times and attendance data automatically.",
-    technologies: ["API Integration", "System Architecture"],
-    categories: ["Professional Work", "Enterprise App"],
-    projectType: "professional",
-    featured: false,
-    isConfidential: true,
-    imageType: "illustration",
-    // image: "/projects/employee-management.png",
-    features: [
-      "Connected WhatsApp Analyzer API with the Employee Management backend.",
-      "Automated attendance and IN/OUT tracking.",
-    ],
-  },
-  {
-    id: "corporate-website",
-    title: "Corporate Website Updates",
-    description:
-      "Enhanced the company's corporate website by integrating a chatbot and implementing a centralized header and footer layout for consistency.",
-    technologies: ["Frontend", "Chatbot Integration", "UI Correction"],
-    categories: ["Professional Work", "Web App"],
-    projectType: "professional",
-    featured: false,
-    isConfidential: true,
-    imageType: "illustration",
-    // image: "/projects/corporate-website.png",
-    features: [
-      "Integrated chatbot functionality.",
-      "Created centralized, responsive header and footer components.",
-    ],
-  },
-  {
-    id: "flutter-employee-app",
-    title: "Flutter Employee App Bug Fixes",
-    description:
-      "Resolved critical UI and backend bugs in an existing Flutter mobile application, improving app stability and user experience.",
-    technologies: ["Flutter", "Dart", "Debugging"],
-    categories: ["Professional Work", "Mobile App"],
-    projectType: "professional",
-    featured: false,
-    isConfidential: true,
-    imageType: "illustration",
-    // image: "/projects/flutter-app.png",
-    features: [
-      "Fixed UI rendering issues across devices.",
-      "Resolved backend API connection bugs.",
-    ],
-  },
+  // {
+  //   id: "whatsapp-data-analyzer",
+  //   title: "WhatsApp Data Analyzer",
+  //   description:
+  //     "Engineered authentication and modernized the UI for an existing data analyzer. Refactored core logic to improve the accuracy of IN/OUT times and penalty calculations from exported chat data.",
+  //   technologies: ["React", "API Integration", "Auth", "UI/UX"],
+  //   categories: ["Professional Work", "Data Analysis"],
+  //   projectType: "professional",
+  //   featured: false,
+  //   isConfidential: true,
+  //   imageType: "illustration",
+  //   // image: "/projects/whatsapp-analyzer.png",
+  //   features: [
+  //     "Built secure authentication flow for data access.",
+  //     "Refactored IN/OUT time and penalty calculation logic.",
+  //     "Modernized the UI for better user experience.",
+  //     "Utilized AI tools for debugging and testing.",
+  //   ],
+  // },
+  // {
+  //   id: "employee-management-system",
+  //   title: "Employee Management System",
+  //   description:
+  //     "Integrated the WhatsApp Analyzer API into the existing Employee Management platform to fetch and display real-time IN/OUT times and attendance data automatically.",
+  //   technologies: ["API Integration", "System Architecture"],
+  //   categories: ["Professional Work", "Enterprise App"],
+  //   projectType: "professional",
+  //   featured: false,
+  //   isConfidential: true,
+  //   imageType: "illustration",
+  //   // image: "/projects/employee-management.png",
+  //   features: [
+  //     "Connected WhatsApp Analyzer API with the Employee Management backend.",
+  //     "Automated attendance and IN/OUT tracking.",
+  //   ],
+  // },
+  // {
+  //   id: "corporate-website",
+  //   title: "Corporate Website Updates",
+  //   description:
+  //     "Enhanced the company's corporate website by integrating a chatbot and implementing a centralized header and footer layout for consistency.",
+  //   technologies: ["Frontend", "Chatbot Integration", "UI Correction"],
+  //   categories: ["Professional Work", "Web App"],
+  //   projectType: "professional",
+  //   featured: false,
+  //   isConfidential: true,
+  //   imageType: "illustration",
+  //   // image: "/projects/corporate-website.png",
+  //   features: [
+  //     "Integrated chatbot functionality.",
+  //     "Created centralized, responsive header and footer components.",
+  //   ],
+  // },
+  // {
+  //   id: "flutter-employee-app",
+  //   title: "Flutter Employee App Bug Fixes",
+  //   description:
+  //     "Resolved critical UI and backend bugs in an existing Flutter mobile application, improving app stability and user experience.",
+  //   technologies: ["Flutter", "Dart", "Debugging"],
+  //   categories: ["Professional Work", "Mobile App"],
+  //   projectType: "professional",
+  //   featured: false,
+  //   isConfidential: true,
+  //   imageType: "illustration",
+  //   // image: "/projects/flutter-app.png",
+  //   features: [
+  //     "Fixed UI rendering issues across devices.",
+  //     "Resolved backend API connection bugs.",
+  //   ],
+  // },
 
   // --- CLIENT WORK (Freelance) ---
   {
