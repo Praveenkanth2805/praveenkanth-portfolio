@@ -5,16 +5,17 @@ export const experiences: Experience[] = [
     id: "microbotware",
     company: "Microbotware Technologies",
     role: "Software Developer",
-    period: "Aug 5, 2026 - Present", // Update with your exact joining month
+    period: "Aug 5, 2026 - Present",
     description:
-      "Contributed to existing production applications, focusing on feature integration, bug fixing, UI modernization, and API connectivity.",
+      "Contributing to production application development through feature implementation, API integration, debugging, and UI improvements.",
     points: [
-      "Engineered a secure authentication flow and modernized the UI for the WhatsApp Data Analyzer.",
-      "Refactored core logic to accurately calculate IN/OUT times and penalties from exported chat data.",
-      "Integrated the Analyzer API with the Employee Management system for automated tracking.",
-      "Resolved critical UI and backend issues in the Flutter application.",
-      "Centralized header/footer and integrated a chatbot into the corporate website.",
-      "Utilized AI tools for debugging and testing while personally handling final deployment and production setup.",
+      "Developed and enhanced features across existing web and mobile applications.",
+      "Implemented authentication workflows and integrated REST APIs.",
+      "Refactored application logic and resolved functional issues to improve reliability.",
+      "Modernized UI components and improved responsive user experiences.",
+      "Worked on Flutter application debugging and backend API connectivity.",
+      "Integrated chatbot functionality and developed reusable frontend components.",
+      "Used AI-assisted development tools for debugging, testing, and improving development productivity.",
     ],
   },
 ];
