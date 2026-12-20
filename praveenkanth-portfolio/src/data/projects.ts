@@ -2,67 +2,8 @@ import type { Project } from "@/types/project";
 
 export const projects: Project[] = [
   // --- PRODUCTS (Self-Built) ---
-  {
-    id: "pibblora-extension",
-    title: "Pibblora - Chrome Extension",
-    description:
-      "A cute, playful browser customization suite featuring animated virtual pets, magical cursor effects, and a fully customizable New Tab (DreamTab). Built with a strict local-first architecture for 100% user privacy.",
-    technologies: [
-      "React", "TypeScript", "Vite", "Tailwind CSS", 
-      "Framer Motion", "Chrome Extension API"
-    ],
-    categories: ["Browser Extension", "Web App", "UI/UX"],
-    projectType: "product",
-    featured: true,
-    liveDemo: "https://pibblora-extension.vercel.app/",
-    github: "https://github.com/Praveenkanth2805/pibblora-extension",
-    // imageType: "illustration",
-    image: "/projects/pibblora.png", // Add image path here
-    imageType: "screenshot",         // Change to "screenshot" if you add a real image
-    features: [
-      "Browser Buddy: Animated pets (Cat, Pikachu, Spider-Man) that roam the screen.",
-      "Interactive Spider Web: Dynamic SVG path animations for the spider pet.",
-      "Cursor Magic: Zero-lag, GPU-accelerated custom cursor trails (Neon, Stars).",
-      "DreamTab: A dreamy new tab with live clocks, search, and productivity widgets.",
-      "Optimized Performance: Reduced extension size by 50% (724KB to 362KB) via asset optimization.",
-      "Hydration-Safe: Mounted content script in an isolated root element to prevent React errors."
-    ],
-  },
 
-  // --- PRODUCTS (Self-Built) ---
-  {
-    id: "prykrypt",
-    title: "PryKrypt – Image Steganography",
-    description:
-      "A privacy-focused image steganography web app that lets users hide secret text inside PNG and JPEG images, with optional password-based encryption. All processing happens locally in the browser.",
-    technologies: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Web Crypto API",
-    ],
-    categories: [
-      "Web Development",
-      "Cybersecurity",
-      "Privacy",
-    ],
-    projectType: "product",
-    featured: true,
-    liveDemo: "https://prykrypt.vercel.app/",
-    github: "https://github.com/Praveenkanth2805/prykrypt",
-    image: "/projects/prykrypt.png", // Add image path here
-    imageType: "screenshot",
-    features: [
-      "Hide secret text inside PNG and JPEG images",
-      "Extract hidden messages from PryKrypt images",
-      "Optional password-based AES-256-GCM encryption",
-      "Browser-based local processing with no server-side content handling",
-      "Privacy-focused design with no telemetry",
-    ],
-  },
-
-  
+ 
 {
   id: "paisakeeper",
   title: "PaisaKeeper – Personal Finance Manager",
@@ -102,7 +43,102 @@ export const projects: Project[] = [
   ],
 },
 
+{
+  id: "pockettools",
+  title: "PocketTools – All-in-One Utility Toolkit",
+  description:
+    "A collection of practical everyday utility tools built with a responsive interface and Android support. Designed to provide quick access to useful tools in one lightweight application.",
+  technologies: [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Capacitor",
+    "Android"
+  ],
+  categories: [
+    "Web Development",
+    "Mobile Development",
+    "Utility App"
+  ],
+  projectType: "product",
+  featured: true,
+  github: "https://github.com/Praveenkanth2805/PocketTools",
+  image: "/projects/pockettools.png",
+  downloadUrl:
+  "https://github.com/Praveenkanth2805/PocketTools/releases/latest",
+  imageType: "screenshot",
+  features: [
+    "QR Code and Barcode generation and scanning",
+    "Code 128, Code 39 and EAN-13 barcode support",
+    "Digital Compass",
+    "Digital Spirit Level with 45°, 90° and 180° indicators",
+    "Responsive mobile-friendly interface",
+    "Android APK distribution through GitHub Releases",
+    "Centralized application update availability"
+  ],
+},
 
+  // --- PRODUCTS (Self-Built) ---
+  {
+    id: "prykrypt",
+    title: "PryKrypt – Image Steganography",
+    description:
+      "A privacy-focused image steganography web app that lets users hide secret text inside PNG and JPEG images, with optional password-based encryption. All processing happens locally in the browser.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Web Crypto API",
+    ],
+    categories: [
+      "Web Development",
+      "Cybersecurity",
+      "Privacy",
+    ],
+    projectType: "product",
+    featured: true,
+    liveDemo: "https://prykrypt.vercel.app/",
+    github: "https://github.com/Praveenkanth2805/prykrypt",
+    image: "/projects/prykrypt.png", // Add image path here
+    imageType: "screenshot",
+    features: [
+      "Hide secret text inside PNG and JPEG images",
+      "Extract hidden messages from PryKrypt images",
+      "Optional password-based AES-256-GCM encryption",
+      "Browser-based local processing with no server-side content handling",
+      "Privacy-focused design with no telemetry",
+    ],
+  },
+
+{
+    id: "pibblora-extension",
+    title: "Pibblora - Chrome Extension",
+    description:
+      "A cute, playful browser customization suite featuring animated virtual pets, magical cursor effects, and a fully customizable New Tab (DreamTab). Built with a strict local-first architecture for 100% user privacy.",
+    technologies: [
+      "React", "TypeScript", "Vite", "Tailwind CSS", 
+      "Framer Motion", "Chrome Extension API"
+    ],
+    categories: ["Browser Extension", "Web App", "UI/UX"],
+    projectType: "product",
+    featured: true,
+    liveDemo: "https://pibblora-extension.vercel.app/",
+    github: "https://github.com/Praveenkanth2805/pibblora-extension",
+    // imageType: "illustration",
+    image: "/projects/pibblora.png", // Add image path here
+    imageType: "screenshot",         // Change to "screenshot" if you add a real image
+    features: [
+      "Browser Buddy: Animated pets (Cat, Pikachu, Spider-Man) that roam the screen.",
+      "Interactive Spider Web: Dynamic SVG path animations for the spider pet.",
+      "Cursor Magic: Zero-lag, GPU-accelerated custom cursor trails (Neon, Stars).",
+      "DreamTab: A dreamy new tab with live clocks, search, and productivity widgets.",
+      "Optimized Performance: Reduced extension size by 50% (724KB to 362KB) via asset optimization.",
+      "Hydration-Safe: Mounted content script in an isolated root element to prevent React errors."
+    ],
+  },
+ 
   // --- PROFESSIONAL WORK (CONFIDENTIAL) ---
   // {
   //   id: "whatsapp-data-analyzer",
@@ -297,6 +333,7 @@ export const projects: Project[] = [
     categories: ["Frontend", "Design System"],
     projectType: "academic",
     featured: false,
+    github: "https://github.com/Praveenkanth2805/praveenkanth-design-lab",
     imageType: "illustration",
     // image: "/projects/ui-showcase.png",
     features: [
