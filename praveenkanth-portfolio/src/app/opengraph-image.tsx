@@ -29,7 +29,7 @@ export default async function Image() {
           Software Developer & AI-Assisted Developer
         </div>
         <div style={{ marginTop: 12, fontSize: 24, color: "#94a3b8", fontFamily: "monospace" }}>
-          $ React · Laravel · Python · Flutter · REST APIs
+          $ React · NextJs · Python · Flutter · REST APIs
         </div>
       </div>
     ),

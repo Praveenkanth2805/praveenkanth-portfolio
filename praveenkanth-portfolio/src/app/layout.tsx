@@ -17,7 +17,7 @@ export const metadata: Metadata = {
      "Official portfolio of Praveenkanth G, showcasing software projects, full-stack web and mobile development skills, Python development, and AI-assisted development workflows.",
   keywords: [
     "Praveenkanth G", "Full-Stack Developer", "AI-Assisted Developer",
-    "React", "Next.js", "Laravel", "Python", "Flutter", "Portfolio",
+    "React", "Next.js", "Python", "Flutter", "Portfolio",
   ],
   verification: {
   google: "RdYckMqKa8nAtaBuypwgtsEaYCK1PRXIiQVYlDh1mFs",

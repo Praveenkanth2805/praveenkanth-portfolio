@@ -11,7 +11,7 @@ import { cn } from "@/lib/cn";
 const TAGLINES = [
   "Full-Stack Web & Mobile Applications",
   "AI-Assisted Development Workflow",
-  "React · Laravel · Python · Flutter",
+  "React · NextJs · Python · Flutter",
 ];
 
 export function Hero() {
@@ -99,7 +99,7 @@ export function Hero() {
                 { text: "whoami", tone: "prompt" },
                 { text: "Praveenkanth G — Software Developer & AI-Assisted Developer", tone: "output" },
                 { text: "stack", tone: "prompt" },
-                { text: "React · Laravel · Python · Flutter · REST APIs", tone: "output" },
+                { text: "React · NextJs · Python · Flutter · REST APIs", tone: "output" },
                 { text: "hint", tone: "prompt" },
                 { text: "Type 'help' or click a command below", tone: "output" },
               ]}
